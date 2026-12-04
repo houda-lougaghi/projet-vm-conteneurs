@@ -1,0 +1,5 @@
+bw_mbps 620.667038 MB/s
+iops 591.414680 iops
+lat_mean_us 26949.73424142 us
+lat_p95_us 50593.792 us
+lat_p99_us 60030.976 us
