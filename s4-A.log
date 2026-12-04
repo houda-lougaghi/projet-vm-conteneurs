@@ -1,0 +1,86 @@
+[1;34m[orch][0m Plan : scénarios [s4], environnements [vm docker], 2 essai(s) d'échauffement + 10 répétition(s)
+[1;34m[orch][0m Cible : njioua@192.168.0.190 (projet : ~/projet-vm-conteneurs) ; résultats : /home/superviseur/projet-vm-conteneurs/results/s4-A-raw-layer
+[1;34m[orch][0m   s4 : disque, instances en concurrence [1 4], profil A
+[1;34m[orch][0m Vérifications préalables
+[1;34m[vm][0m Prérequis OK.
+[1;34m[docker][0m Prérequis OK.
+[1;34m[orch][0m === Scénario s4 ===
+[1;34m[orch][0m S4 | vm | 1 instance(s) en concurrence
+[1;34m[docker][0m Prérequis OK.
+[1;34m[docker][0m Tous les conteneurs 'bench-ctr-*' ont été supprimés.
+[1;34m[vm][0m Création de bench-vm-1 (2 vCPU, 2048 Mo)
+WARNING  Requested memory 2048 MiB is less than the recommended 3072 MiB for OS ubuntu24.04
+[1;34m[vm][0m 1 VM prête(s), profil A : voir /home/njioua/projet-vm-conteneurs/work/instances-vm.csv
+[1;34m[orch][0m s4 | vm | niveau 1 | essai 1/10 (échauffement)
+[1;34m[orch][0m s4 | vm | niveau 1 | essai 2/10 (échauffement)
+[1;34m[orch][0m s4 | vm | niveau 1 | essai 1/10
+[1;34m[orch][0m s4 | vm | niveau 1 | essai 2/10
+[1;34m[orch][0m s4 | vm | niveau 1 | essai 3/10
+[1;34m[orch][0m s4 | vm | niveau 1 | essai 4/10
+[1;34m[orch][0m s4 | vm | niveau 1 | essai 5/10
+[1;34m[orch][0m s4 | vm | niveau 1 | essai 6/10
+[1;34m[orch][0m s4 | vm | niveau 1 | essai 7/10
+[1;34m[orch][0m s4 | vm | niveau 1 | essai 8/10
+[1;34m[orch][0m s4 | vm | niveau 1 | essai 9/10
+[1;34m[orch][0m s4 | vm | niveau 1 | essai 10/10
+[1;34m[orch][0m S4 | vm | 4 instance(s) en concurrence
+[1;34m[docker][0m Prérequis OK.
+[1;34m[docker][0m Tous les conteneurs 'bench-ctr-*' ont été supprimés.
+[1;34m[vm][0m Création de bench-vm-2 (2 vCPU, 2048 Mo)
+WARNING  Requested memory 2048 MiB is less than the recommended 3072 MiB for OS ubuntu24.04
+[1;34m[vm][0m Création de bench-vm-3 (2 vCPU, 2048 Mo)
+WARNING  Requested memory 2048 MiB is less than the recommended 3072 MiB for OS ubuntu24.04
+[1;34m[vm][0m Création de bench-vm-4 (2 vCPU, 2048 Mo)
+WARNING  Requested memory 2048 MiB is less than the recommended 3072 MiB for OS ubuntu24.04
+[1;34m[vm][0m 4 VM prête(s), profil A : voir /home/njioua/projet-vm-conteneurs/work/instances-vm.csv
+[1;34m[orch][0m s4 | vm | niveau 4 | essai 1/10 (échauffement)
+[1;34m[orch][0m s4 | vm | niveau 4 | essai 2/10 (échauffement)
+[1;34m[orch][0m s4 | vm | niveau 4 | essai 1/10
+[1;34m[orch][0m s4 | vm | niveau 4 | essai 2/10
+[1;34m[orch][0m s4 | vm | niveau 4 | essai 3/10
+[1;34m[orch][0m s4 | vm | niveau 4 | essai 4/10
+[1;34m[orch][0m s4 | vm | niveau 4 | essai 5/10
+[1;34m[orch][0m s4 | vm | niveau 4 | essai 6/10
+[1;34m[orch][0m s4 | vm | niveau 4 | essai 7/10
+[1;34m[orch][0m s4 | vm | niveau 4 | essai 8/10
+[1;34m[orch][0m s4 | vm | niveau 4 | essai 9/10
+[1;34m[orch][0m s4 | vm | niveau 4 | essai 10/10
+[1;34m[orch][0m S4 | docker | 1 instance(s) en concurrence
+[1;34m[vm][0m Toutes les VM 'bench-vm-*' ont été supprimées.
+[1;34m[docker][0m Création de bench-ctr-1 (2 CPU, 2048 Mo)
+[1;34m[docker][0m 1 conteneur(s) prêt(s), profil A : voir /home/njioua/projet-vm-conteneurs/work/instances-docker.csv
+[1;34m[orch][0m s4 | docker | niveau 1 | essai 1/10 (échauffement)
+[1;34m[orch][0m s4 | docker | niveau 1 | essai 2/10 (échauffement)
+[1;34m[orch][0m s4 | docker | niveau 1 | essai 1/10
+[1;34m[orch][0m s4 | docker | niveau 1 | essai 2/10
+[1;34m[orch][0m s4 | docker | niveau 1 | essai 3/10
+[1;34m[orch][0m s4 | docker | niveau 1 | essai 4/10
+[1;34m[orch][0m s4 | docker | niveau 1 | essai 5/10
+[1;34m[orch][0m s4 | docker | niveau 1 | essai 6/10
+[1;34m[orch][0m s4 | docker | niveau 1 | essai 7/10
+[1;34m[orch][0m s4 | docker | niveau 1 | essai 8/10
+[1;34m[orch][0m s4 | docker | niveau 1 | essai 9/10
+[1;34m[orch][0m s4 | docker | niveau 1 | essai 10/10
+[1;34m[orch][0m S4 | docker | 4 instance(s) en concurrence
+[1;34m[vm][0m Toutes les VM 'bench-vm-*' ont été supprimées.
+[1;34m[docker][0m Création de bench-ctr-2 (2 CPU, 2048 Mo)
+[1;34m[docker][0m Création de bench-ctr-3 (2 CPU, 2048 Mo)
+[1;34m[docker][0m Création de bench-ctr-4 (2 CPU, 2048 Mo)
+[1;34m[docker][0m 4 conteneur(s) prêt(s), profil A : voir /home/njioua/projet-vm-conteneurs/work/instances-docker.csv
+[1;34m[orch][0m s4 | docker | niveau 4 | essai 1/10 (échauffement)
+[1;34m[orch][0m s4 | docker | niveau 4 | essai 2/10 (échauffement)
+[1;34m[orch][0m s4 | docker | niveau 4 | essai 1/10
+[1;34m[orch][0m s4 | docker | niveau 4 | essai 2/10
+[1;34m[orch][0m s4 | docker | niveau 4 | essai 3/10
+[1;34m[orch][0m s4 | docker | niveau 4 | essai 4/10
+[1;34m[orch][0m s4 | docker | niveau 4 | essai 5/10
+[1;34m[orch][0m s4 | docker | niveau 4 | essai 6/10
+[1;34m[orch][0m s4 | docker | niveau 4 | essai 7/10
+[1;34m[orch][0m s4 | docker | niveau 4 | essai 8/10
+[1;34m[orch][0m s4 | docker | niveau 4 | essai 9/10
+[1;34m[orch][0m s4 | docker | niveau 4 | essai 10/10
+[1;34m[vm][0m Toutes les VM 'bench-vm-*' ont été supprimées.
+[1;34m[docker][0m Prérequis OK.
+[1;34m[docker][0m Tous les conteneurs 'bench-ctr-*' ont été supprimés.
+[1;34m[orch][0m Terminé en 186 min. Résultats : /home/superviseur/projet-vm-conteneurs/results/s4-A-raw-layer/results.csv
+[1;34m[orch][0m Analyse : python3 analysis/analyze.py /home/superviseur/projet-vm-conteneurs/results/s4-A-raw-layer
