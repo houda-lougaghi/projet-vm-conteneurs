@@ -1,0 +1,17 @@
+scenario,profile,level,metric,unit,vm_mean,vm_ci95,docker_mean,docker_ci95,diff_abs_docker_minus_vm,diff_pct_vs_vm,n_vm,n_docker,verdict
+s3,A,1,c16_p50_ms,ms,1.936,0.07720312004057862,1.936,0.06435115029274921,0.0,0.0,10,10,IC qui se recouvrent : pas de conclusion sans test complémentaire
+s3,A,1,c16_p90_ms,ms,2.184,0.08281652627344376,2.251,0.06339431838895337,0.06699999999999973,3.067765567765555,10,10,IC qui se recouvrent : pas de conclusion sans test complémentaire
+s3,A,1,c16_p99_ms,ms,2.5669999999999997,0.11168621023206043,2.5629999999999997,0.06951945422685647,-0.0040000000000000036,-0.15582391897156228,10,10,IC qui se recouvrent : pas de conclusion sans test complémentaire
+s3,A,1,c16_rps,req/s,8059.644,313.1659313194641,8073.9710000000005,252.6577388849661,14.327000000000226,0.17776219396291232,10,10,IC qui se recouvrent : pas de conclusion sans test complémentaire
+s3,A,1,c256_p50_ms,ms,3.9939999999999998,0.32571054582865444,5.317,1.4585878112324948,1.3230000000000004,33.12468703054583,10,10,IC qui se recouvrent : pas de conclusion sans test complémentaire
+s3,A,1,c256_p90_ms,ms,12.257,2.7993656161987843,19.776,15.500177804860948,7.519,61.34453781512605,10,10,IC qui se recouvrent : pas de conclusion sans test complémentaire
+s3,A,1,c256_p99_ms,ms,27.174,11.37913118598006,38.614999999999995,25.47452894477658,11.440999999999995,42.10274527121511,10,10,IC qui se recouvrent : pas de conclusion sans test complémentaire
+s3,A,1,c256_rps,req/s,51758.651999999995,3464.1848668098287,42898.225,7259.153805136039,-8860.426999999996,-17.118736013449496,10,10,IC qui se recouvrent : pas de conclusion sans test complémentaire
+s3,A,1,c64_p50_ms,ms,0.968,0.04432596638540439,0.974,0.07959611990543258,0.006000000000000005,0.6198347107438023,10,10,IC qui se recouvrent : pas de conclusion sans test complémentaire
+s3,A,1,c64_p90_ms,ms,2.068,0.2878621512043569,3.622,3.734975055897428,1.5539999999999998,75.14506769825917,10,10,IC qui se recouvrent : pas de conclusion sans test complémentaire
+s3,A,1,c64_p99_ms,ms,6.718000000000001,4.389031085551343,8.556999999999999,7.333787928362531,1.8389999999999977,27.374218517415862,10,10,IC qui se recouvrent : pas de conclusion sans test complémentaire
+s3,A,1,c64_rps,req/s,51923.134,4103.60748736805,51240.614,7840.9096382156,-682.5199999999968,-1.314481518006977,10,10,IC qui se recouvrent : pas de conclusion sans test complémentaire
+s3,A,1,tcp_down_gbps,Gbit/s,0.93833,0.004132724830375225,0.93976,0.0008735993809521623,0.0014300000000000423,0.15239840994107,10,10,IC qui se recouvrent : pas de conclusion sans test complémentaire
+s3,A,1,tcp_down_retransmits,count,704.3,125.19944660724343,671.5,118.26568716665031,-32.799999999999955,-4.65710634672724,10,10,IC qui se recouvrent : pas de conclusion sans test complémentaire
+s3,A,1,tcp_up_gbps,Gbit/s,0.9314,0.004876579157565265,0.9331699999999999,0.00020245988145802654,0.0017699999999999383,0.1900365041872384,10,10,IC qui se recouvrent : pas de conclusion sans test complémentaire
+s3,A,1,tcp_up_retransmits,count,0.0,0.0,0.3,0.6786,0.3,,10,10,IC qui se recouvrent : pas de conclusion sans test complémentaire

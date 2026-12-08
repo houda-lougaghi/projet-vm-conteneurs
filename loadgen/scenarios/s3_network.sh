@@ -36,8 +36,9 @@ s3_once() {
     record_parsed "${f}.wrk_c${c}.parsed" "c${c}_"
   done
   # latence à faible débit constant
-  run_wrk2 "http://${host}:${port}/" 8 "${S3_LAT_RATE}" "${WRK_DURATION}" "${f}.lat.txt" || true
+  run_wrk2 "http://${host}:${port}/" 8 "${S3_LAT_RATE}" 30 "${f}.lat.txt" || true
   parse_wrk "${f}.lat.txt" > "${f}.lat.parsed"
+  [ -s "${f}.lat.parsed" ] || warn "S3 : wrk2 sans résultat, voir ${f}.lat.txt"
   record_parsed "${f}.lat.parsed" "lat_"
 }
 

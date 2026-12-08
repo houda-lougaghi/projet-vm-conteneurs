@@ -1,0 +1,13 @@
+Running 15s test @ http://10.10.10.1:9301/
+  2 threads and 64 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency     1.20ms  711.50us  13.72ms   86.18%
+    Req/Sec    23.30k     9.76k   36.11k    51.00%
+  Latency Distribution
+     50%    1.01ms
+     75%    1.37ms
+     90%    2.08ms
+     99%    3.62ms
+  696232 requests in 15.03s, 286.84MB read
+Requests/sec:  46337.50
+Transfer/sec:     19.09MB
